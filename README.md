@@ -1,6 +1,6 @@
 # Maji Mayotte
 
-Les tours d'eau de Mayotte, clairs et simples : https://zaff976.github.io/maji-mayotte/
+Les tours d'eau de Mayotte, clairs et simples : https://maji-mayotte.github.io/
 
 Appli indépendante, non officielle. Horaires d'après le planning publié par la SMAE.
 
